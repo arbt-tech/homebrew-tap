@@ -1,7 +1,7 @@
 cask "bareview" do
   version "1.0.0"
   # sha256 is filled in by the first scripts/release.sh run.
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "7471b48c114511f4cf8c21e3adfa3fa9dc6dee288df5b97b91b50e956ec51f1b"
 
   url "https://bareview.app/releases/Bareview-#{version}.dmg"
   name "Bareview"
