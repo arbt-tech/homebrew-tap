@@ -1,6 +1,6 @@
 cask "muxbell" do
-  version "1.0.1"
-  sha256 "def3b502222d6aad1d13f97246e24d238863a60fe556345a4bf8c5db9f4fc894"
+  version "1.0.2"
+  sha256 "06aa5bd33073b811abfb03fb1ff368ddbff2fcac3bc4055d86008488abfd1356"
 
   url "https://muxbell.com/releases/Muxbell-#{version}.dmg"
   name "Muxbell"
