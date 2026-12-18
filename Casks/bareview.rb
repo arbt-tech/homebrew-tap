@@ -8,6 +8,8 @@ cask "bareview" do
   desc "Minimal, focused Markdown viewer"
   homepage "https://bareview.app/"
 
+  disable! date: "2026-12-18", because: :discontinued
+
   livecheck do
     url "https://bareview.app/appcast.xml"
     strategy :sparkle, &:short_version

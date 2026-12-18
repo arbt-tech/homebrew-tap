@@ -2,10 +2,9 @@
 
 Homebrew casks for Arbiter Technologies' macOS apps. Each cask downloads the
 notarized DMG from the app's own site (`github.com/arbt-tech/homebrew-tap` is
-shorthand `arbt-tech/tap`) and verifies it against a pinned checksum. Both apps
-update themselves in place via Sparkle, so the casks are marked
-`auto_updates true` — `brew upgrade` will not fight the in-app updater; use
-`brew upgrade --cask --greedy <cask>` only to force the cask's pinned version.
+shorthand `arbt-tech/tap`) and verifies it against a pinned checksum. Casks for apps
+that update themselves via Sparkle use `auto_updates true`. To force the tap's
+pinned version of an available cask, use `brew upgrade --cask --greedy <cask>`.
 
 ## [Muxbell](https://muxbell.com/) — menu-bar bell and dashboard for tmux sessions
 
@@ -21,9 +20,11 @@ and is intentionally left in place by brew.
 
 ## [Bareview](https://bareview.app/) — minimal, focused macOS Markdown viewer
 
-```sh
-brew install --cask arbt-tech/tap/bareview
+Bareview has been discontinued. New installs are disabled. Updating the tap
+leaves existing copies and preferences in place. To remove an installed copy,
+choose one of the following commands.
 
+```sh
 brew uninstall --cask bareview        # remove the app
 brew uninstall --zap --cask bareview  # also remove preferences/caches
 ```
