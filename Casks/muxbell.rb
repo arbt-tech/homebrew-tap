@@ -7,6 +7,8 @@ cask "muxbell" do
   desc "Menu-bar bell and dashboard for tmux sessions"
   homepage "https://muxbell.com/"
 
+  disable! date: "2026-12-18", because: :discontinued
+
   livecheck do
     url "https://muxbell.com/appcast.xml"
     strategy :sparkle, &:short_version
